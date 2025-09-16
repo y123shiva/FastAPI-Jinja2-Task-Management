@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | Task Manager</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="login-container">
+    <div class="login-card">
+        <h2>Login</h2>
+
+        {% if error %}
+            <p class="flash error">{{ error }}</p>
+        {% endif %}
+
+        <form method="post" action="/app/login" class="login-form">
+            <input type="text" name="username" placeholder="Username" required>
+            <input type="password" name="password" placeholder="Password" required>
+            <button type="submit" class="btn btn-login">Login</button>
+        </form>
+
+        <p class="login-note">Use your credentials to access the dashboard.</p>
+    </div>
+</div>
+</body>
+</html>

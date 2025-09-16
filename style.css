@@ -1,0 +1,379 @@
+/* Login Page Styles */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f4f8;
+}
+
+.login-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    width: 320px;
+    text-align: center;
+}
+
+.login-card h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.btn-login {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    width: 100%;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-login:hover {
+    background-color: #45a049;
+}
+
+.flash.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.login-note {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* Base Styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef1f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Container Box */
+.container {
+    background-color: #ffffff;
+    max-width: 960px;
+    margin: 40px auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    position: relative;
+}
+
+/* Header Section */
+.header {
+    margin-bottom: 30px;
+}
+
+.welcome-text {
+    font-size: 28px;
+    color: #333;
+}
+
+/* Logout Button (Top-Right Corner) */
+.logout-link {
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    padding: 8px 16px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    color: white;
+    background-color: #6f42c1;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.logout-link:hover,
+.logout-link:focus-visible {
+    background-color: #5a32a3;
+}
+
+/* Create Task Button Section */
+.create-task-wrapper {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-create {
+    background-color: #28a745;
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+}
+
+.btn-create:hover,
+.btn-create:focus-visible {
+    background-color: #218838;
+}
+
+/* Section Headings */
+h2, h3 {
+    color: #222;
+    margin-top: 0;
+}
+
+.section-title {
+    margin-top: 30px;
+    font-size: 22px;
+    color: #333;
+    font-weight: 600;
+}
+
+/* Flash Message */
+.flash {
+    background-color: #d4edda;
+    padding: 12px 16px;
+    border: 1px solid #c3e6cb;
+    border-radius: 8px;
+    color: #155724;
+    font-size: 15px;
+    margin: 10px 0 20px;
+}
+
+/* Task Form */
+.task-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+    align-items: center;
+}
+
+.task-form input[type="text"],
+.task-form textarea,
+.task-form button {
+    box-sizing: border-box;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.task-form input[type="text"],
+.task-form textarea {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    background-color: #fafafa;
+    transition: border-color 0.3s;
+    min-width: 200px;
+}
+
+.task-form input[type="text"]:focus-visible,
+.task-form textarea:focus-visible {
+    outline: none;
+    border-color: #6f42c1;
+}
+
+.task-form textarea {
+    min-height: 60px;
+    resize: vertical;
+}
+
+.task-form button {
+    padding: 10px 20px;
+    height: 42px;
+    border-radius: 6px;
+    border: none;
+    background-color: #28a745;
+    color: #fff;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    white-space: nowrap;
+}
+
+.task-form button:hover,
+.task-form button:focus-visible {
+    background-color: #218838;
+}
+
+/* Filter Form */
+.filter-form {
+    margin: 10px 0 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+label {
+    font-size: 16px;
+    color: #333;
+}
+
+select {
+    padding: 8px 12px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Table Styling */
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th,
+table td {
+    padding: 14px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    font-size: 15px;
+}
+
+/* Status Badges */
+.badge {
+    padding: 6px 12px;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.Completed {
+    background-color: #28a745;
+}
+
+.Failed {
+    background-color: #dc3545;
+}
+
+.In-Progress {
+    background-color: #fd7e14;
+}
+
+/* Generic Buttons */
+.btn {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-right: 6px;
+    font-weight: 600;
+    transition: opacity 0.3s, background-color 0.3s;
+}
+
+.btn-edit {
+    background-color: #90caf9;  /* Light blue background */
+    color: #0d47a1;             /* Dark blue text */
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-edit:hover,
+.btn-edit:focus-visible {
+    background-color: #0056b3;
+}
+
+.btn-delete,
+.btn-danger {
+    background-color: #dc3545;
+    color: #fff;
+}
+
+.btn-delete:hover,
+.btn-danger:hover,
+.btn-delete:focus-visible,
+.btn-danger:focus-visible {
+    background-color: #c82333;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 600px) {
+    .task-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-form {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .logout-link {
+        position: static;
+        align-self: flex-end;
+        margin-top: 10px;
+    }
+
+    .create-task-wrapper {
+        justify-content: center;
+    }
+}
+
+.pagination {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.pagination a {
+    display: inline-block;
+    margin: 0 5px;
+    padding: 8px 14px;
+    background-color: #f2f2f2;
+    color: #333;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.pagination a {
+    background-color: #f3e5f5;
+    color: #6a1b9a;
+    border: 1px solid #ce93d8;
+}
+
+.pagination a:hover {
+    background-color: #ab47bc;
+    color: white;
+    border-color: #ab47bc;
+}
+
+.pagination a.active {
+    background-color: #8e24aa;
+    color: white;
+    border-color: #8e24aa;
+}

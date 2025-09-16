@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Task</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="container">
+
+    <!-- Back to Dashboard in Top-Right -->
+    <a href="/app/dashboard" class="logout-link">← Back to Dashboard</a>
+
+    <!-- Header -->
+    <div class="header">
+        <h2 class="welcome-text">Edit Task #{{ task.id }}</h2>
+    </div>
+
+    <!-- Flash Message Placeholder -->
+    {% if flash_message %}
+        <p class="flash">{{ flash_message }}</p>
+    {% endif %}
+
+    <!-- Edit Task Form -->
+    <form action="/app/task/update/{{ task.id }}" method="post" class="task-form">
+        <input type="text" name="title" value="{{ task.title }}" placeholder="Task Title" required>
+        <textarea name="description" placeholder="Description (optional)">{{ task.description }}</textarea>
+
+        <label for="status">Status:</label>
+        <select name="status" id="status">
+            <option value="In Progress" {% if task.status == "In Progress" %}selected{% endif %}>In Progress</option>
+            <option value="Completed" {% if task.status == "Completed" %}selected{% endif %}>Completed</option>
+            <option value="Failed" {% if task.status == "Failed" %}selected{% endif %}>Failed</option>
+        </select>
+
+        <button type="submit" class="btn btn-edit">Update Task</button>
+    </form>
+
+</div>
+</body>
+</html>
